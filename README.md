@@ -98,6 +98,10 @@ O log guarda também as cores. Para o ver colorido: `cat config_rede.log` ou `le
 - **Cuidado com a interface principal.** Configurar com dados errados a interface que dá acesso à rede pode deixar a máquina sem ligação. Recomenda-se testar numa interface secundária ou numa máquina virtual.
 - A deteção de IP em uso depende de o outro equipamento responder ao ping.
 
+## Relatório
+
+Os testes realizados, com capturas de ecrã de cada validação, estão no [relatório em PDF](testesrealizados-config_rede.sh_pedroribeiro.pdf).
+
 ## Autor
 
 Pedro Ribeiro — T0134569 — ATEC, C.CISEG PL 1026
